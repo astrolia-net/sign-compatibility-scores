@@ -1,0 +1,21 @@
+{
+  "upload_type": "dataset",
+  "title": "Sun-sign compatibility scores of a rule-based model, 78 sign pairs",
+  "version": "2026.12",
+  "creators": [
+    {
+      "name": "Astrolia"
+    }
+  ],
+  "description": "<p>Distribution of the compatibility score of a rule-based model of two birth charts for the 78 sun-sign pairs: 200 synthetic chart pairs per sign pair, fixed seed 229. The numbers describe the model, not real couples. Separate columns carry the sign-level indices shown on the astrolia.net pair pages. Files: CSV and JSON.</p><p>Positions computed from NASA JPL DE ephemerides; NASA and JPL do not endorse astrology or this project. Publisher: https://astrolia.net</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "astrology",
+    "zodiac",
+    "compatibility",
+    "synastry",
+    "dataset",
+    "csv"
+  ]
+}

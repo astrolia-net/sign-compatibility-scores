@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Sun-sign compatibility scores of a rule-based model, 78 sign pairs"
+type: dataset
+version: "2026.12"
+authors:
+  - name: "Astrolia"
+url: "https://astrolia.net"
+license: CC-BY-4.0
+keywords:
+  - astrology
+  - zodiac
+  - compatibility
+  - synastry
+  - dataset
+  - csv
