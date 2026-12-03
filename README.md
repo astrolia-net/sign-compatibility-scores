@@ -1,5 +1,7 @@
 # Sun-sign compatibility scores of a rule-based model, 78 sign pairs
 
+**DOI**: [10.5281/zenodo.24801909](https://doi.org/10.5281/zenodo.24801909) (all versions: [10.5281/zenodo.24801908](https://doi.org/10.5281/zenodo.24801908))
+
 For every one of the 78 unordered pairs of sun signs (12 same-sign pairs and 66 mixed pairs), the distribution of the compatibility score of a rule-based model of two birth charts: mean, median, 10th and 90th percentile and the share of each result level. 78 rows.
 
 **Files**: `sign-compatibility-scores.csv` and `sign-compatibility-scores.json` (same rows plus metadata).

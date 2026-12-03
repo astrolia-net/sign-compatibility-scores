@@ -5,6 +5,7 @@ type: dataset
 version: "2026.12"
 authors:
   - name: "Astrolia"
+doi: "10.5281/zenodo.24801909"
 url: "https://astrolia.net"
 license: CC-BY-4.0
 keywords:
